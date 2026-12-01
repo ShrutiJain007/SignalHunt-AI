@@ -1,0 +1,34 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large original and intermediate datasets
+data/Health_and_Personal_Care.jsonl
+data/Health_and_Personal_Care_cleaned.jsonl
+data/Health_and_Personal_Care_final.jsonl
+data/SignalHunt_working_data.jsonl
+data/review_embeddings.dat
+data/review_metadata.csv
+data/clustered_complaint_reviews.csv
+
+# Temporary files
+*.log
+
+test_gemini.py
+notebooks/cluster_review_inspection.txt
